@@ -3,7 +3,7 @@ module github.com/jirihnidek/rhsm2
 go 1.26.0
 
 require (
-	github.com/creasty/defaults v1.11.0
+	github.com/creasty/defaults v1.11.1
 	github.com/google/uuid v1.6.0
 	github.com/henvic/httpretty v0.2.0
 	github.com/jeandeaual/go-locale v0.0.0-20250612000132-0ef82f21eade
